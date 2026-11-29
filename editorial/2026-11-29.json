@@ -1,0 +1,38 @@
+{
+  "run_date": "2026-11-29",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/nutrition-coaching-client-resources/",
+      "title": "How to build nutrition coaching resources clients can actually use",
+      "audience": "Nutrition professional service design",
+      "intent": "Turn recurring client questions into focused resources with a clear purpose, a useful next step and a reliable review process."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/employee-wellness-benefits-inventory/",
+      "title": "Build an employee wellness benefits inventory before adding another program",
+      "audience": "HR benefits coordination",
+      "intent": "Map existing wellness offers, access routes and responsible owners to see what employees can use and which gaps need a decision."
+    }
+  ],
+  "sources": [
+    "https://www.cdc.gov/workplacehealthpromotion/pdf/WorkplaceHealth-Checklist.pdf"
+  ],
+  "evidence": "Original editorial/inventory frameworks and fictional examples; brief CDC existing-activities inventory context. No medical, ROI, pricing, benefit-eligibility or unverified feature claims.",
+  "topic_basis": "November23 weekly hypotheses plus audience rotation and distinct coverage gaps; no fresh analytics or measured volume claim.",
+  "images": [
+    {
+      "asset": "assets/nutrition-coaching-client-resources.webp",
+      "generated_original": "exec-9fbebe8d-dcb0-4f4d-8d35-974d8646bb24.png",
+      "alt": "Illustrated nutrition professional arranging blank educational cards in an oak stand beside a notebook and fruit",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/employee-wellness-benefits-inventory.webp",
+      "generated_original": "exec-62f1601f-d214-431f-ac25-fb3613d24036.png",
+      "alt": "Illustrated HR colleagues sorting plain folders and cards into a benefits inventory on an oak table",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "67-page structural audit passed; metadata/schema/dates/anchors/sitemap validated; both articles and33-cardjournal rendered at320px with imagesloaded,CTAinsideviewport and nohorizontaloverflow;viewportreset. Live verification pending."
+}

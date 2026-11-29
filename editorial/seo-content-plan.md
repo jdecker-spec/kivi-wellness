@@ -129,3 +129,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Prospective owners: /blog/wellness-business-local-market-research/ — customer demand and alternatives before commitment, distinct from territory rights, financial worksheet and ownership-route comparison. Brief primary SBA market-research context; no local data, sales forecast or guaranteed viability.
 - Audience/search-intent hypotheses from November23 weekly plan, rotation and coverage gaps; no fresh GA/GSC pull or invented volume. Preserve existing coaching/report/platform query targets.
 - Distinct labeled generated WebP illustrations, natural alt text, dated metadata/schema, contextual links/backlinks, discovery CTAs, journal/sitemap. Avoid close goal or market-demand variants next.
+
+
+## November29 daily publication
+- Nutrition professionals: /blog/nutrition-coaching-client-resources/ — choosing, structuring and maintaining general client explanations; distinct from intake, food-record discussion and service contact boundaries. Original editorial framework, no dietary prescription or unverified library-feature claim.
+- HR: /blog/employee-wellness-benefits-inventory/ — verified register of existing offers and access routes before adding services; distinct from vendor procurement, budget approval, pilot operation and task ownership. Brief CDC inventory context; no benefit eligibility determination, integrations or outcome promises.
+- Audience/search-intent hypotheses using November23 weekly plan and gaps; no fresh GA/GSC pull or invented volume. Preserve existing query targets on refreshed coach/report/platform guides.
+- Two distinct labeled generated WebP images, natural alt text, dated schema/metadata, contextual links/backlinks, discovery CTAs, index/sitemap. Avoid close resource-library and benefits-inventory variants next.
