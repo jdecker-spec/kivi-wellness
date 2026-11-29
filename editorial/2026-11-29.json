@@ -1,6 +1,6 @@
 {
   "run_date": "2026-11-29",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/nutrition-coaching-client-resources/",
@@ -34,5 +34,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "67-page structural audit passed; metadata/schema/dates/anchors/sitemap validated; both articles and33-cardjournal rendered at320px with imagesloaded,CTAinsideviewport and nohorizontaloverflow;viewportreset. Live verification pending."
+  "checks": "67-page structural audit passed; metadata/schema/dates/anchors/sitemap validated; both articles and33-cardjournal rendered at320px with imagesloaded,CTAinsideviewport and nohorizontaloverflow;viewportreset. Both public HTTPS URLs, images, journal and sitemap verified200 with correct dates/canonicals and valid schema; analytics/navigation preserved.",
+  "publication_commit": "c4ba7f5",
+  "verification": [
+    {
+      "route": "/blog/nutrition-coaching-client-resources/",
+      "status": "200",
+      "bytes": 39176,
+      "title": [
+        "How to build nutrition coaching resources clients can actually use | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/nutrition-coaching-client-resources/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/employee-wellness-benefits-inventory/",
+      "status": "200",
+      "bytes": 38786,
+      "title": [
+        "Build an employee wellness benefits inventory before adding another program | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/employee-wellness-benefits-inventory/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/nutrition-coaching-client-resources.webp",
+      "status": "200",
+      "bytes": 194628
+    },
+    {
+      "route": "/assets/employee-wellness-benefits-inventory.webp",
+      "status": "200",
+      "bytes": 220978
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 49259,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 6412,
+      "both_posts_present": true
+    }
+  ]
 }
