@@ -1,6 +1,6 @@
 {
   "run_date": "2026-11-30",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/coaching-program-client-offboarding/",
@@ -34,5 +34,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "69-page structural audit passed; metadata/schema/dates/anchors/sitemap validated; both articles and35-cardjournal rendered at320px with imagesloaded,CTAinsideviewport and nohorizontaloverflow;viewportreset. Live verification pending."
+  "checks": "69-page structural audit passed; metadata/schema/dates/anchors/sitemap validated; both articles and35-cardjournal rendered at320px with imagesloaded,CTAinsideviewport and nohorizontaloverflow;viewportreset. Both public HTTPS URLs, images, journal and sitemap verified200 with correct dates/canonicals and valid schema; analytics/navigation preserved.",
+  "publication_commit": "4fef138",
+  "verification": [
+    {
+      "route": "/blog/coaching-program-client-offboarding/",
+      "status": "200",
+      "bytes": 38847,
+      "title": [
+        "Client offboarding for coaches: finish the program with a clear next step | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/coaching-program-client-offboarding/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/wellness-franchise-owner-interview-questions/",
+      "status": "200",
+      "bytes": 39380,
+      "title": [
+        "Questions to ask current and former wellness franchise owners | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/wellness-franchise-owner-interview-questions/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/coaching-program-client-offboarding.webp",
+      "status": "200",
+      "bytes": 206906
+    },
+    {
+      "route": "/assets/wellness-franchise-owner-interview-questions.webp",
+      "status": "200",
+      "bytes": 308626
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 50620,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 6655,
+      "both_posts_present": true
+    }
+  ]
 }
