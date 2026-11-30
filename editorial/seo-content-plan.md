@@ -136,3 +136,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - HR: /blog/employee-wellness-benefits-inventory/ — verified register of existing offers and access routes before adding services; distinct from vendor procurement, budget approval, pilot operation and task ownership. Brief CDC inventory context; no benefit eligibility determination, integrations or outcome promises.
 - Audience/search-intent hypotheses using November23 weekly plan and gaps; no fresh GA/GSC pull or invented volume. Preserve existing query targets on refreshed coach/report/platform guides.
 - Two distinct labeled generated WebP images, natural alt text, dated schema/metadata, contextual links/backlinks, discovery CTAs, index/sitemap. Avoid close resource-library and benefits-inventory variants next.
+
+
+## November30 daily publication
+- Coaches/trainers: /blog/coaching-program-client-offboarding/ — planned service closure, support/access expectations and next arrangements; distinct from progress-report content and reconnecting after a gap. Original fictional framework, no clinical or automated access/export claims.
+- Franchise buyers: /blog/wellness-franchise-owner-interview-questions/ — gathering and contextualizing operator experience alongside current evidence; distinct from cost, territory, training and renewal investigations. Brief primary FTC interview context; no Kivi reference-count, testimonial or earnings claim.
+- Audience/search-intent hypotheses informed by November23 weekly plan and coverage gaps. No fresh GA/GSC pull in this daily run, which precedes the separate Monday review. Preserve later weekly edits and existing query targets.
+- Distinct labeled generated WebP artwork, natural alt text, dated metadata/schema, internal links/backlinks, discovery CTAs, journal/sitemap. Avoid close closure or owner-interview variants next.

@@ -1,0 +1,38 @@
+{
+  "run_date": "2026-11-30",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/coaching-program-client-offboarding/",
+      "title": "Client offboarding for coaches: finish the program with a clear next step",
+      "audience": "Coaches and trainer service delivery",
+      "intent": "Plan a useful closing review, clarify what support ends and agree on the next step when a coaching program reaches its conclusion."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-owner-interview-questions/",
+      "title": "Questions to ask current and former wellness franchise owners",
+      "audience": "Franchise buyer research",
+      "intent": "Use owner interviews to investigate the working reality of a franchise, record context and identify which claims still need documentary verification."
+    }
+  ],
+  "sources": [
+    "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise"
+  ],
+  "evidence": "Original closure/interview frameworks and fictional examples; brief FTC current/former-franchisee interview context. No clinical, earnings, testimonial, reference-count or unverified feature claims.",
+  "topic_basis": "November23 weekly hypotheses and distinct coverage gaps; no fresh analytics or measured volume claim; preserve upcoming weekly changes.",
+  "images": [
+    {
+      "asset": "assets/coaching-program-client-offboarding.webp",
+      "generated_original": "exec-3962007b-cd76-4f8a-b874-a0b3f91fa61b.png",
+      "alt": "Illustrated trainer and adult client reviewing a blank folder near the open doorway of a bright training studio",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-owner-interview-questions.webp",
+      "generated_original": "exec-5a947d39-a067-463d-b900-2d1e077dc1a1.png",
+      "alt": "Illustrated prospective business owner taking notes while another operator shares an experience in a quiet cafe",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "69-page structural audit passed; metadata/schema/dates/anchors/sitemap validated; both articles and35-cardjournal rendered at320px with imagesloaded,CTAinsideviewport and nohorizontaloverflow;viewportreset. Live verification pending."
+}
