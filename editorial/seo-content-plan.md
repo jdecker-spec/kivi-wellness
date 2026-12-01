@@ -143,3 +143,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Franchise buyers: /blog/wellness-franchise-owner-interview-questions/ — gathering and contextualizing operator experience alongside current evidence; distinct from cost, territory, training and renewal investigations. Brief primary FTC interview context; no Kivi reference-count, testimonial or earnings claim.
 - Audience/search-intent hypotheses informed by November23 weekly plan and coverage gaps. No fresh GA/GSC pull in this daily run, which precedes the separate Monday review. Preserve later weekly edits and existing query targets.
 - Distinct labeled generated WebP artwork, natural alt text, dated metadata/schema, internal links/backlinks, discovery CTAs, journal/sitemap. Avoid close closure or owner-interview variants next.
+
+
+## December1 daily publication
+- HR: remote/hybrid employee access journey, distinct from shift-based invitations, benefits inventory and program feedback.
+- Coaches: substitute session coverage, distinct from general team handoff and club governance.
+- Audience/search-intent hypotheses using November23 saved weekly plan and coverage inventory; no fresh analytics or invented volume. Original fictional frameworks, no health, ROI or unverified feature claims.
+- Two distinct labeled generated WebP illustrations; dated metadata/schema, internal links/backlinks, natural discovery CTAs, journal and sitemap. Avoid close access/coverage variants next; rotate audience.

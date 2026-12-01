@@ -1,0 +1,36 @@
+{
+  "run_date": "2026-12-01",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/remote-hybrid-employee-wellness-access/",
+      "title": "How to make workplace wellness accessible to remote and hybrid employees",
+      "audience": "Companies and HR",
+      "intent": "Design a practical access route for employees who work away from the office, with clear invitations, usable alternatives and a named support contact."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/substitute-coach-session-coverage-plan/",
+      "title": "A substitute coach coverage plan: keep the session clear when staff change",
+      "audience": "Coaches and team leaders",
+      "intent": "Prepare a substitute coach with the session purpose, boundaries, practical arrangements and a clear route for questions before they take responsibility."
+    }
+  ],
+  "sources": [],
+  "evidence": "Original operational frameworks and explicitly fictional examples; no external medical, legal, quantitative or product-feature claims.",
+  "topic_basis": "Audience/search-intent hypotheses from saved November23 weekly plan and inventory, not measured new demand.",
+  "images": [
+    {
+      "asset": "assets/remote-hybrid-employee-wellness-access.webp",
+      "generated_original": "exec-6e6499e5-9fb4-48fd-bd49-4e04e09e86f0.png",
+      "alt": "Illustrated remote coworkers considering invitation cards in separate calm home workspaces",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/substitute-coach-session-coverage-plan.webp",
+      "generated_original": "exec-bc4576b8-06ae-46d2-a8d4-ecbb51f8d0a6.png",
+      "alt": "Illustrated head coach briefing a substitute coach with a blank session card beside a training-hall bench",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "71-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and37-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}
