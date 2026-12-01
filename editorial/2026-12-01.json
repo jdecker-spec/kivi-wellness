@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-01",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/remote-hybrid-employee-wellness-access/",
@@ -32,5 +32,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "71-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and37-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "71-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and37-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved.",
+  "publication_commit": "ebe2162",
+  "verification": [
+    {
+      "route": "/blog/remote-hybrid-employee-wellness-access/",
+      "status": "200",
+      "bytes": 38655,
+      "title": [
+        "How to make workplace wellness accessible to remote and hybrid employees | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/remote-hybrid-employee-wellness-access/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/substitute-coach-session-coverage-plan/",
+      "status": "200",
+      "bytes": 38603,
+      "title": [
+        "A substitute coach coverage plan: keep the session clear when staff change | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/substitute-coach-session-coverage-plan/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/remote-hybrid-employee-wellness-access.webp",
+      "status": "200",
+      "bytes": 235372
+    },
+    {
+      "route": "/assets/substitute-coach-session-coverage-plan.webp",
+      "status": "200",
+      "bytes": 247448
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 51960,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 6895,
+      "both_posts_present": true
+    }
+  ]
 }
