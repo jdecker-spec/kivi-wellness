@@ -150,3 +150,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Coaches: substitute session coverage, distinct from general team handoff and club governance.
 - Audience/search-intent hypotheses using November23 saved weekly plan and coverage inventory; no fresh analytics or invented volume. Original fictional frameworks, no health, ROI or unverified feature claims.
 - Two distinct labeled generated WebP illustrations; dated metadata/schema, internal links/backlinks, natural discovery CTAs, journal and sitemap. Avoid close access/coverage variants next; rotate audience.
+
+
+## December2 daily publication
+- Nutrition professionals: choosing nutrition coaching software through a fictional client journey, essential requirements and demonstrated scope; distinct from nutrition onboarding, resource development and client conversation guides.
+- Health professionals/practice leaders: client-experience walkthrough from inquiry to follow-up, observable friction and checked improvements; distinct from defining the offer and staff task handoff.
+- Audience/search-intent hypotheses using saved November23 weekly plan and content inventory; no fresh analytics or invented volume. Original fictional operational frameworks, no medical/ROI or unverified feature claims.
+- Distinct labeled generated WebP imagery; dated metadata/schema, contextual internal links/backlinks, discovery CTA, journal and sitemap. Avoid close software-selection and journey-audit variants next; rotate audiences.

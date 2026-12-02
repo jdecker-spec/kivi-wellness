@@ -1,0 +1,36 @@
+{
+  "run_date": "2026-12-02",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/choosing-nutrition-coaching-software/",
+      "title": "How to choose nutrition coaching software around your client workflow",
+      "audience": "Nutrition professionals",
+      "intent": "Compare nutrition coaching software by testing a client scenario, clarifying staff responsibilities and checking the proposed service before committing."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-practice-client-experience-audit/",
+      "title": "A client-experience audit for your wellness practice: find the confusing steps",
+      "audience": "Health professionals and practice leaders",
+      "intent": "Walk through your wellness service from inquiry to follow-up, identify unclear expectations and assign practical improvements your team can review."
+    }
+  ],
+  "sources": [],
+  "evidence": "Original operational/procurement frameworks and explicitly fictional examples. No external health, research, quantitative, legal or investment claims; no product capability asserted.",
+  "topic_basis": "Audience/search-intent hypotheses using saved November23 weekly plan and coverage inventory; no fresh analytics or measured-volume claim.",
+  "images": [
+    {
+      "asset": "assets/choosing-nutrition-coaching-software.webp",
+      "generated_original": "exec-cdb5b88f-baa6-4f6c-a6a0-3afd741b0b04.png",
+      "alt": "Illustrated nutrition professional comparing blank workflow cards beside a laptop and fruit at an oak desk",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-practice-client-experience-audit.webp",
+      "generated_original": "exec-f624284f-3aa5-4252-b1ee-db3dbfee570c.png",
+      "alt": "Illustrated wellness practice manager reviewing a blank checklist along the route from reception to a consultation area",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "73-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and39-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}
