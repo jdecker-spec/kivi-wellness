@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-02",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/choosing-nutrition-coaching-software/",
@@ -32,5 +32,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "73-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and39-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "73-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and39-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved.",
+  "publication_commit": "b09ae6d",
+  "verification": [
+    {
+      "route": "/blog/choosing-nutrition-coaching-software/",
+      "status": "200",
+      "bytes": 39529,
+      "title": [
+        "How to choose nutrition coaching software around your client workflow | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/choosing-nutrition-coaching-software/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/wellness-practice-client-experience-audit/",
+      "status": "200",
+      "bytes": 39309,
+      "title": [
+        "A client-experience audit for your wellness practice: find the confusing steps | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/wellness-practice-client-experience-audit/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/choosing-nutrition-coaching-software.webp",
+      "status": "200",
+      "bytes": 227654
+    },
+    {
+      "route": "/assets/wellness-practice-client-experience-audit.webp",
+      "status": "200",
+      "bytes": 209628
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 53355,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 7136,
+      "both_posts_present": true
+    }
+  ]
 }
