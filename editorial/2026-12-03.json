@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-03",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/personal-trainer-coaching-caseload-planning/",
@@ -34,5 +34,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "75-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and41-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "75-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and41-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved.",
+  "publication_commit": "b5c826b",
+  "verification": [
+    {
+      "route": "/blog/personal-trainer-coaching-caseload-planning/",
+      "status": "200",
+      "bytes": 39290,
+      "title": [
+        "How many coaching clients can you support? A caseload planning worksheet | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/personal-trainer-coaching-caseload-planning/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/wellness-franchise-pre-opening-dependency-plan/",
+      "status": "200",
+      "bytes": 39754,
+      "title": [
+        "Before opening a wellness franchise: build a dependency plan, not just a date | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/wellness-franchise-pre-opening-dependency-plan/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/personal-trainer-coaching-caseload-planning.webp",
+      "status": "200",
+      "bytes": 231392
+    },
+    {
+      "route": "/assets/wellness-franchise-pre-opening-dependency-plan.webp",
+      "status": "200",
+      "bytes": 277454
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 54775,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 7389,
+      "both_posts_present": true
+    }
+  ]
 }
