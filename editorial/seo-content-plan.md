@@ -157,3 +157,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Health professionals/practice leaders: client-experience walkthrough from inquiry to follow-up, observable friction and checked improvements; distinct from defining the offer and staff task handoff.
 - Audience/search-intent hypotheses using saved November23 weekly plan and content inventory; no fresh analytics or invented volume. Original fictional operational frameworks, no medical/ROI or unverified feature claims.
 - Distinct labeled generated WebP imagery; dated metadata/schema, contextual internal links/backlinks, discovery CTA, journal and sitemap. Avoid close software-selection and journey-audit variants next; rotate audiences.
+
+
+## December3 daily publication
+- Trainers: caseload time-budget worksheet, distinct from client progress, group-format comparison and software migration. Fictional arithmetic, no universal client limit, productivity or savings claim.
+- Prospective franchise owners/investors: pre-opening dependency planning, distinct from training entitlements, costs and territory diligence. Brief FTC training/assistance context; original illustrative task-order framework, no Kivi opening timetable or earnings claim.
+- Audience/search-intent hypotheses using saved November23 weekly plan and current coverage; no fresh analytics or invented volume.
+- Distinct labeled generated WebP illustrations; dates/schema/metadata, contextual links/backlinks, discovery CTA, journal/sitemap. Avoid close caseload or opening-timetable variants next; rotate audiences.

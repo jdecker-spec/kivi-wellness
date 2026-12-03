@@ -1,0 +1,38 @@
+{
+  "run_date": "2026-12-03",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/personal-trainer-coaching-caseload-planning/",
+      "title": "How many coaching clients can you support? A caseload planning worksheet",
+      "audience": "Trainers and coaching business owners",
+      "intent": "Plan your coaching caseload around sessions, preparation, follow-up and business work before accepting another client or expanding a package."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-pre-opening-dependency-plan/",
+      "title": "Before opening a wellness franchise: build a dependency plan, not just a date",
+      "audience": "Prospective franchise owners and investors",
+      "intent": "Map the decisions, responsibilities and evidence that need to come together before a wellness franchise opening date becomes a workable plan."
+    }
+  ],
+  "sources": [
+    "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise"
+  ],
+  "evidence": "Original operational frameworks and explicitly fictional examples/arithmetic; brief FTC general training/assistance context. No universal caseload, clinical, ROI, opening-time or unverified feature promises.",
+  "topic_basis": "Audience/search-intent hypotheses from saved November23 weekly plan and content gaps; no fresh analytics or measured volume claim.",
+  "images": [
+    {
+      "asset": "assets/personal-trainer-coaching-caseload-planning.webp",
+      "generated_original": "exec-504ec5a8-5f2a-448d-9396-8ae1318bbf11.png",
+      "alt": "Illustrated fitness coach arranging blank weekly schedule cards at an oak desk in a bright training studio",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-pre-opening-dependency-plan.webp",
+      "generated_original": "exec-5cfc48b8-4222-45d3-9037-d983f00699b8.png",
+      "alt": "Illustrated prospective wellness business owners arranging blank planning cards beside a floor plan in a reception space",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "75-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and41-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}
