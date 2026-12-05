@@ -164,3 +164,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Prospective franchise owners/investors: pre-opening dependency planning, distinct from training entitlements, costs and territory diligence. Brief FTC training/assistance context; original illustrative task-order framework, no Kivi opening timetable or earnings claim.
 - Audience/search-intent hypotheses using saved November23 weekly plan and current coverage; no fresh analytics or invented volume.
 - Distinct labeled generated WebP illustrations; dates/schema/metadata, contextual links/backlinks, discovery CTA, journal/sitemap. Avoid close caseload or opening-timetable variants next; rotate audiences.
+
+
+## December4 daily publication
+- HR: participation-stage definitions, denominators and delivery review; distinct from feedback questions, budgets and service procurement. Brief CDC process/outcome evaluation context; original fictional arithmetic, no benchmark or ROI claims.
+- Team leaders/coaches: travel-week schedule versions, contact routes and return-to-routine coordination; distinct from weekly questions, single-session cover and season feedback. Original fictional framework, no training/medical prescription or unverified feature claims.
+- Audience/search-intent hypotheses using saved November23 weekly plan and coverage inventory; no fresh analytics or invented volume.
+- Distinct labeled generated WebP imagery; dates/schema/metadata, contextual links/backlinks, discovery CTA, journal/sitemap. Avoid close measurement-funnel/travel-communication variants next; rotate audience.

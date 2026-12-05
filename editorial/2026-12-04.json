@@ -1,0 +1,38 @@
+{
+  "run_date": "2026-12-04",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/employee-wellness-participation-measurement/",
+      "title": "How to measure employee wellness participation without overclaiming results",
+      "audience": "Companies and HR",
+      "intent": "Define participation stages, choose clear denominators and use a simple delivery review to understand where employees encounter barriers."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/sports-team-travel-week-communication-plan/",
+      "title": "A travel-week communication plan for coaches and sports teams",
+      "audience": "Coaches and team leaders",
+      "intent": "Keep athletes and staff clear on schedule changes, contact routes and follow-up during a trip without turning every update into another message thread."
+    }
+  ],
+  "sources": [
+    "https://www.cdc.gov/workplacehealthpromotion/pdf/workplacehealth-checklist.pdf"
+  ],
+  "evidence": "Original operational frameworks and fictional arithmetic/examples; brief CDC process/outcome measurement context. No clinical, benchmark, ROI or unverified feature promises.",
+  "topic_basis": "Audience/search-intent hypotheses using saved November23 weekly plan and coverage gaps; no fresh analytics or measured-volume claim.",
+  "images": [
+    {
+      "asset": "assets/employee-wellness-participation-measurement.webp",
+      "generated_original": "exec-49b243d5-164d-451c-a814-c72dfc6acce2.png",
+      "alt": "Illustrated HR coordinator reviewing blank participation milestone cards in a calm workspace with plants",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/sports-team-travel-week-communication-plan.webp",
+      "generated_original": "exec-02894bd1-2622-4c66-991b-9f805756173e.png",
+      "alt": "Illustrated adult coach and athlete reviewing a blank itinerary beside a team bus with mountains beyond",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "77-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and43-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}
