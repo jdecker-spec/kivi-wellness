@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-05",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/nutrition-education-workshop-planning/",
@@ -35,5 +35,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "79-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and45-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "79-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and45-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved.",
+  "publication_commit": "176fe12",
+  "verification": [
+    {
+      "route": "/blog/nutrition-education-workshop-planning/",
+      "status": "200",
+      "bytes": 39236,
+      "title": [
+        "How to plan a nutrition education workshop with one clear purpose | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/nutrition-education-workshop-planning/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/wellness-franchise-area-representative-vs-local-operator/",
+      "status": "200",
+      "bytes": 39939,
+      "title": [
+        "Area representative or local wellness operator: which role are you investigating? | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/wellness-franchise-area-representative-vs-local-operator/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/nutrition-education-workshop-planning.webp",
+      "status": "200",
+      "bytes": 261532
+    },
+    {
+      "route": "/assets/wellness-franchise-area-representative-vs-local-operator.webp",
+      "status": "200",
+      "bytes": 246062
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 57550,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 7895,
+      "both_posts_present": true
+    }
+  ]
 }
