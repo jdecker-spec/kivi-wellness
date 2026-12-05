@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-04",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/employee-wellness-participation-measurement/",
@@ -34,5 +34,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "77-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and43-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "77-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and43-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved.",
+  "publication_commit": "3f314f9",
+  "verification": [
+    {
+      "route": "/blog/employee-wellness-participation-measurement/",
+      "status": "200",
+      "bytes": 39177,
+      "title": [
+        "How to measure employee wellness participation without overclaiming results | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/employee-wellness-participation-measurement/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/sports-team-travel-week-communication-plan/",
+      "status": "200",
+      "bytes": 38941,
+      "title": [
+        "A travel-week communication plan for coaches and sports teams | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/sports-team-travel-week-communication-plan/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/employee-wellness-participation-measurement.webp",
+      "status": "200",
+      "bytes": 242854
+    },
+    {
+      "route": "/assets/sports-team-travel-week-communication-plan.webp",
+      "status": "200",
+      "bytes": 143234
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 56122,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 7638,
+      "both_posts_present": true
+    }
+  ]
 }
