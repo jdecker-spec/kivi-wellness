@@ -171,3 +171,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Team leaders/coaches: travel-week schedule versions, contact routes and return-to-routine coordination; distinct from weekly questions, single-session cover and season feedback. Original fictional framework, no training/medical prescription or unverified feature claims.
 - Audience/search-intent hypotheses using saved November23 weekly plan and coverage inventory; no fresh analytics or invented volume.
 - Distinct labeled generated WebP imagery; dates/schema/metadata, contextual links/backlinks, discovery CTA, journal/sitemap. Avoid close measurement-funnel/travel-communication variants next; rotate audience.
+
+
+## December5 daily publication
+- Nutrition professionals/program leaders: focused live education workshop design, scope, activity and follow-through; distinct from resource authoring and individual onboarding. Original fictional learning examples, no dietary prescription or outcome claim.
+- Franchise professionals/investors: area-representative versus local-operation role investigation; current Kivi role description and brief FTC adviser/document-review context. No role availability, compensation, exclusivity, authority or earnings invented.
+- Audience/search-intent hypotheses using saved November23 weekly plan and coverage gaps; no fresh analytics or measured volume.
+- Distinct labeled generated WebP imagery; dates/schema/metadata, contextual internal links/backlinks, discovery CTA, journal/sitemap. Avoid close workshop and regional-role variants next; rotate audiences.

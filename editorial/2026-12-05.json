@@ -1,0 +1,39 @@
+{
+  "run_date": "2026-12-05",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/nutrition-education-workshop-planning/",
+      "title": "How to plan a nutrition education workshop with one clear purpose",
+      "audience": "Nutrition professionals and program leaders",
+      "intent": "Build a focused group workshop around a practical learning question, an appropriate discussion format and a useful next step for participants."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-area-representative-vs-local-operator/",
+      "title": "Area representative or local wellness operator: which role are you investigating?",
+      "audience": "Franchise professionals and investors",
+      "intent": "Compare the work of supporting a regional network with operating a local wellness business, then identify the responsibilities and terms you need to verify."
+    }
+  ],
+  "sources": [
+    "https://consumer.ftc.gov/consumer-alerts/2023/07/franchise-fundamentals-considering-calculating-consulting",
+    "https://kiviwellness.com/franchise-opportunities/area-representatives/"
+  ],
+  "evidence": "Original workshop/role-comparison frameworks and fictional examples; current public Kivi regional-role description and brief FTC document/adviser context. No clinical, earnings, compensation, availability or unverified feature claims.",
+  "topic_basis": "Audience/search-intent hypotheses using saved November23 weekly plan and coverage gaps; no fresh analytics or measured-volume claim.",
+  "images": [
+    {
+      "asset": "assets/nutrition-education-workshop-planning.webp",
+      "generated_original": "exec-583d961c-1699-4da6-a337-0b81f7dd3b38.png",
+      "alt": "Illustrated nutrition educator arranging blank lesson cards beside fruit in a bright small-group teaching room",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-area-representative-vs-local-operator.webp",
+      "generated_original": "exec-a62d1cd4-e8c1-4e74-afa2-9feab21d7377.png",
+      "alt": "Illustrated business professionals discussing a simple network sketch beside a calm wellness reception",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "79-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and45-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}
