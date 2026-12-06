@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-06",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/running-coach-consultation-preparation/",
@@ -36,5 +36,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "82-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated; Kodi page/sitemap preserved. Both articles and47-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "82-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated; Kodi page/sitemap preserved. Both articles and47-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved. Kodi page200; complete head/main identical to current preserved source. Footer transformed by Cloudflare email obfuscation.",
+  "publication_commit": "d038a48",
+  "verification": [
+    {
+      "route": "/blog/running-coach-consultation-preparation/",
+      "status": "200",
+      "bytes": 39185,
+      "title": [
+        "What to bring to a running-coach consultation: goals, context and questions | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/running-coach-consultation-preparation/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/wellness-service-change-client-communication/",
+      "status": "200",
+      "bytes": 39071,
+      "title": [
+        "How to tell clients about a change to your wellness service | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/wellness-service-change-client-communication/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/running-coach-consultation-preparation.webp",
+      "status": "200",
+      "bytes": 277376
+    },
+    {
+      "route": "/assets/wellness-service-change-client-communication.webp",
+      "status": "200",
+      "bytes": 250922
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 58938,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 8229,
+      "both_posts_present": true
+    }
+  ]
 }
