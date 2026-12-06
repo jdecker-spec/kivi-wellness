@@ -178,3 +178,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Franchise professionals/investors: area-representative versus local-operation role investigation; current Kivi role description and brief FTC adviser/document-review context. No role availability, compensation, exclusivity, authority or earnings invented.
 - Audience/search-intent hypotheses using saved November23 weekly plan and coverage gaps; no fresh analytics or measured volume.
 - Distinct labeled generated WebP imagery; dates/schema/metadata, contextual internal links/backlinks, discovery CTA, journal/sitemap. Avoid close workshop and regional-role variants next; rotate audiences.
+
+
+## December6 daily publication
+- Runners/athletes: first coaching consultation preparation and service-fit questions, distinct from general athlete goal/action worksheet and app participation. Links to current Kodi landing page without repeating unverified credentials/prices. No training prescription or outcomes.
+- Practice leaders: communicating a verified service change, sample notice and consistency checks; distinct from defining the initial offer and general journey audit. No legal notice period, consent determination or automation claim.
+- Audience/search-intent hypotheses using saved November23 plan and coverage inventory; no fresh analytics or volume claim. Preserved newer Kodi page/image commits274d0e5/840c7aa and sitemap.
+- Distinct labeled generated WebP illustrations; dates/schema/metadata, contextual internal links/backlinks, discovery CTA, journal/sitemap. Avoid close consultation/change-notice variants next; rotate audiences.

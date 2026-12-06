@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-06",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/running-coach-consultation-preparation/",
+      "title": "What to bring to a running-coach consultation: goals, context and questions",
+      "audience": "Runners and athletes",
+      "intent": "Prepare a useful first coaching conversation by explaining your running goals, actual schedule and the support you want, then clarify the proposed service."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-service-change-client-communication/",
+      "title": "How to tell clients about a change to your wellness service",
+      "audience": "Health professionals and practice leaders",
+      "intent": "Explain what changes, when it takes effect and what clients need to do, then keep staff instructions, service pages and follow-up messages consistent."
+    }
+  ],
+  "sources": [],
+  "evidence": "Original conversation/communication frameworks and fictional examples; current Kodi route linked without repeating external credential, price or medical claims. No prescribed training, legal notice period or unverified product capability.",
+  "topic_basis": "Audience/search-intent hypotheses using saved November23 weekly plan and coverage gaps; no fresh analytics or measured-volume claim.",
+  "preserved_concurrent_work": [
+    "840c7aa Kodi landing page",
+    "274d0e5 Kodi mobile image ratio"
+  ],
+  "images": [
+    {
+      "asset": "assets/running-coach-consultation-preparation.webp",
+      "generated_original": "exec-9e0e7b97-ca71-4f1c-8101-af7db611ec64.png",
+      "alt": "Illustrated recreational runner preparing blank notes and a weekly calendar near a mountain trailhead cafe",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-service-change-client-communication.webp",
+      "generated_original": "exec-56b5d6b4-914f-4fcc-9e12-e763894d807e.png",
+      "alt": "Illustrated wellness practice colleagues comparing blank service information cards at a welcoming reception desk",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "82-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated; Kodi page/sitemap preserved. Both articles and47-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}
