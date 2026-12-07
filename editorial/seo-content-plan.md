@@ -192,3 +192,14 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Trainers: prospective-client waitlist workflow, acknowledgment and verified opening process; distinct from caseload calculation and existing-client re-engagement. No booking/CRM/queue automation or guaranteed availability.
 - Audience/search-intent hypotheses from saved November23 weekly plan and coverage inventory; no fresh analytics or volume claim. Daily run precedes separate Monday review; preserve subsequent weekly edits.
 - Distinct labeled generated WebP imagery; dates/schema/metadata, contextual links/backlinks, discovery CTA, journal/sitemap. Avoid close champion/waitlist variants next; rotate audience.
+
+
+## December7 weekly SEO/AEO review
+- DirectGoogleUI,settledNov28–Dec4vsNov21–27:GSC4clicks/547impressions/0.7%CTR/11.5positionvs11/324/3.4%/10.6. Clicksdown7,impressionsup223;lowvolume/querymix,no causalclaim. Domainincludesathletesubdomain.
+- Currentqueries:wellnessprogrambudgetexample1click/9impressions;postlaunchfeedbackquestion6impressions;wellnessprogramsurveyquestions3. Currentpagesbudget1/25,feedback0/39,locations0/83. Existingbudget/feedbackguidesrefreshedwithusefulexample/templatesratherthannewcompetingposts.
+- GoogleAIfeatures:79impressions/0clicksvs47/2;feedback12currentimpressions. Googleonly,nocross-assistantcitationclaim.
+- GA4current4sessions/3engaged/24s/22events,Direct4;prior4/4/40s/30events,Direct2+Organic2. Current1discovery_call_clickfrom1user;nogenerate_leadrowineitherweek. Clicknotbooking;consent/tinysampleslimitconclusions.
+- SitemapSuccessDec7,79discovered;indexreportDec3:69indexed/14excluded. Old/home/404fixedwithequivalent301;retiredhealthplans404preserved. FresharticlescrawledDec5notyetindexed:followupwithoutmassrequests.
+- Prioritizeexistingbudgetproposal(targetHRapproval)andfeedbacksurvey(targetHRdeliveryreview),measureovernextsettledwindows. Preserveexistingcoach/report/platformtargets;avoidbudget/surveynear-duplicates. Locationsintentandapphealthprofessionals/capacitydiscoveryremainwatchitems.
+- Possible distinct new briefs,hypothesesonly:franchiserequiredsupplier/purchasingquestions(currentprimarysourcesrequired);coacheswelcominganathleteintoanestablishedteammidseason(checkcoverage). No measuredvolumeclaimed. Rotateaudiences,avoidclosechampion/waitlist/consultationvariants.
+- Weeklyaddednoposts;morningdailyarticlesandnewKodiworkpreserved. Fullbaseline/limits:editorial/weekly-2026-12-07.md.
