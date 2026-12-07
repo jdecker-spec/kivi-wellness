@@ -1,0 +1,36 @@
+{
+  "run_date": "2026-12-07",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/workplace-wellness-champion-role/",
+      "title": "What should a workplace wellness champion do? A practical role brief",
+      "audience": "Companies and HR",
+      "intent": "Define a focused colleague-support role that shares accurate program information, raises practical access questions and keeps responsibility with the right people."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/personal-training-waitlist-workflow/",
+      "title": "How to manage a personal-training waitlist without promising a place",
+      "audience": "Trainers and coaching business owners",
+      "intent": "Give interested clients a clear acknowledgment, explain how openings are considered and keep waitlist contact separate from an agreed coaching service."
+    }
+  ],
+  "sources": [],
+  "evidence": "Original role/workflow frameworks and fictional example messages; no health, research, quantitative, legal-rule, availability or unverified feature claim.",
+  "topic_basis": "Audience/search-intent hypotheses using saved November23 weekly plan and coverage gaps; no fresh analytics or measured-volume claim; daily run separate from Monday review.",
+  "images": [
+    {
+      "asset": "assets/workplace-wellness-champion-role.webp",
+      "generated_original": "exec-57beefc4-e04f-4deb-b25a-0bde784cb040.png",
+      "alt": "Illustrated workplace colleagues discussing a blank wellness information card in a bright shared lounge",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/personal-training-waitlist-workflow.webp",
+      "generated_original": "exec-386553a6-6b39-4160-9d5b-b2bdde5bdfe5.png",
+      "alt": "Illustrated trainer arranging blank inquiry cards beside a calendar at a welcoming fitness studio reception",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "84-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and49-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+}

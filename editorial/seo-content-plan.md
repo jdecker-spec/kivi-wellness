@@ -185,3 +185,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Practice leaders: communicating a verified service change, sample notice and consistency checks; distinct from defining the initial offer and general journey audit. No legal notice period, consent determination or automation claim.
 - Audience/search-intent hypotheses using saved November23 plan and coverage inventory; no fresh analytics or volume claim. Preserved newer Kodi page/image commits274d0e5/840c7aa and sitemap.
 - Distinct labeled generated WebP illustrations; dates/schema/metadata, contextual internal links/backlinks, discovery CTA, journal/sitemap. Avoid close consultation/change-notice variants next; rotate audiences.
+
+
+## December7 daily publication
+- HR: wellness champion role brief, bounded colleague communication and support; distinct from accountable program-owner matrix and participation measurement. Original fictional role invitation/scenarios, no clinical delegation or workload estimate.
+- Trainers: prospective-client waitlist workflow, acknowledgment and verified opening process; distinct from caseload calculation and existing-client re-engagement. No booking/CRM/queue automation or guaranteed availability.
+- Audience/search-intent hypotheses from saved November23 weekly plan and coverage inventory; no fresh analytics or volume claim. Daily run precedes separate Monday review; preserve subsequent weekly edits.
+- Distinct labeled generated WebP imagery; dates/schema/metadata, contextual links/backlinks, discovery CTA, journal/sitemap. Avoid close champion/waitlist variants next; rotate audience.
