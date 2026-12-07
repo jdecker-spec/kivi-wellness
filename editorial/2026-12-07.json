@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-07",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/workplace-wellness-champion-role/",
@@ -32,5 +32,60 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "84-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and49-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending."
+  "checks": "84-page structural audit passed; dates, schema, canonical, anchors, local targets and sitemap XML validated. Both articles and49-cardjournal rendered at320px;images loaded,CTAfit,no horizontaloverflow;viewportreset. Public verification pending. Both public HTTPS articles, images, journal and sitemap verified200 with correct titles/canonicals/dates and valid schema; navigation/analytics preserved.",
+  "publication_commit": "44f17e6",
+  "verification": [
+    {
+      "route": "/blog/workplace-wellness-champion-role/",
+      "status": "200",
+      "bytes": 39494,
+      "title": [
+        "What should a workplace wellness champion do? A practical role brief | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/workplace-wellness-champion-role/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/blog/personal-training-waitlist-workflow/",
+      "status": "200",
+      "bytes": 39262,
+      "title": [
+        "How to manage a personal-training waitlist without promising a place | Kivi Journal"
+      ],
+      "canonical": [
+        "https://kiviwellness.com/blog/personal-training-waitlist-workflow/"
+      ],
+      "schema_valid": true,
+      "analytics_preserved": true,
+      "navigation_preserved": true,
+      "date_correct": true
+    },
+    {
+      "route": "/assets/workplace-wellness-champion-role.webp",
+      "status": "200",
+      "bytes": 266234
+    },
+    {
+      "route": "/assets/personal-training-waitlist-workflow.webp",
+      "status": "200",
+      "bytes": 270546
+    },
+    {
+      "route": "/blog/",
+      "status": "200",
+      "bytes": 60291,
+      "both_posts_present": true
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": "200",
+      "bytes": 8460,
+      "both_posts_present": true
+    }
+  ]
 }
