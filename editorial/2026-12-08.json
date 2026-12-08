@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-08",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/midseason-athlete-team-onboarding/",
+      "title": "How to welcome a new athlete to an established team midseason",
+      "audience": "Sports teams and coaches",
+      "intent": "Use a first-week orientation plan to explain team routines, name a support contact and give a new athlete a clear way to ask questions."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-required-supplier-questions/",
+      "title": "Wellness franchise supplier requirements: questions to ask before buying",
+      "audience": "Franchise professionals and investors",
+      "intent": "Build a purchasing question sheet covering required suppliers, approval routes, recurring commitments and responsibility for equipment or service changes."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+      "reviewed": "2026-12-08",
+      "use": "General franchisor purchasing controls only; original worksheet and fictional examples; no Kivi-specific legal or financial terms asserted."
+    }
+  ],
+  "topic_basis": "Dec7 weekly SEO plan coverage-gap hypotheses; no measured search volume or fresh analytics claimed.",
+  "images": [
+    {
+      "asset": "assets/midseason-athlete-team-onboarding.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-e5ef7c4f-3662-4e88-9acf-c083a62176f2.png",
+      "alt": "Editorial illustration of a coach introducing a new adult athlete to teammates beside an outdoor training field",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-required-supplier-questions.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-ac990d53-120e-4887-8ce9-70df11675ffd.png",
+      "alt": "Editorial illustration of a prospective wellness business owner comparing blank supplier sheets and equipment samples at a wood table",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "86-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 51 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}

@@ -203,3 +203,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Prioritizeexistingbudgetproposal(targetHRapproval)andfeedbacksurvey(targetHRdeliveryreview),measureovernextsettledwindows. Preserveexistingcoach/report/platformtargets;avoidbudget/surveynear-duplicates. Locationsintentandapphealthprofessionals/capacitydiscoveryremainwatchitems.
 - Possible distinct new briefs,hypothesesonly:franchiserequiredsupplier/purchasingquestions(currentprimarysourcesrequired);coacheswelcominganathleteintoanestablishedteammidseason(checkcoverage). No measuredvolumeclaimed. Rotateaudiences,avoidclosechampion/waitlist/consultationvariants.
 - Weeklyaddednoposts;morningdailyarticlesandnewKodiworkpreserved. Fullbaseline/limits:editorial/weekly-2026-12-07.md.
+
+
+## December8 daily publication
+- Coaches: welcoming one athlete into an established team midseason; practical arrival, orientation, teammate boundaries and first follow-up. Distinct from weekly check-ins, travel, handoffs and general athlete goals.
+- Franchise buyers: required supplier and purchasing investigation, alternatives, recurring commitments and a decision record; distinct from broad cost totals. FTC consumer franchise guide reviewed Dec8 for general purchasing-control context; no specific Kivi supplier or investment terms claimed.
+- Topics follow Dec7 weekly coverage-gap hypotheses. No measured volume or fresh analytics claimed; preserve refreshed budget/survey guides and home redirects.
+- Distinct labeled generated illustrations, contextual links/backlinks, discovery CTA and dated metadata/schema. Avoid close midseason welcome or supplier-question variants next; rotate audiences.
