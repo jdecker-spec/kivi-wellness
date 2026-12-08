@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-08",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/midseason-athlete-team-onboarding/",
@@ -37,5 +37,7 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "86-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 51 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+  "checks": "86-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 51 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Public HTTPS verification passed.",
+  "publication_commit": "9f124ad",
+  "live_verification": "2026-12-08: both HTTPS articles and images, journal and sitemap returned 200; titles, canonical URLs, schema, publication date, navigation and analytics references verified."
 }
