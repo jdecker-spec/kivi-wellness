@@ -1,0 +1,36 @@
+{
+  "run_date": "2026-12-09",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/workplace-wellness-program-calendar-planning/",
+      "title": "How to plan a workplace wellness calendar people can actually use",
+      "audience": "Companies and HR",
+      "intent": "Build a usable wellness calendar around employee access, delivery capacity and clear decisions\u2014not a list of activities competing for attention."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/nutrition-coaching-missed-appointment-follow-up/",
+      "title": "How to follow up after a missed nutrition-coaching appointment",
+      "audience": "Nutrition professionals",
+      "intent": "Use a respectful follow-up workflow to acknowledge a missed appointment, clarify the next step and keep scheduling separate from individualized nutrition advice."
+    }
+  ],
+  "sources": [],
+  "evidence": "Original educational operating frameworks and fictional message examples; no health, research, quantitative, legal-rule or unverified product claim.",
+  "topic_basis": "Audience/search-intent hypotheses informed by Dec7 plan and existing coverage; no measured volume or fresh analytics claimed.",
+  "images": [
+    {
+      "asset": "assets/workplace-wellness-program-calendar-planning.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-bb590b9c-fbd1-4584-8e82-d3c607a123fd.png",
+      "alt": "Editorial illustration of colleagues arranging blank wellness calendar grids and colored planning blocks on an oak table",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/nutrition-coaching-missed-appointment-follow-up.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-f74457c4-95cb-40e2-9997-a505b52df577.png",
+      "alt": "Editorial illustration of a nutrition professional reviewing a blank appointment notebook beside a laptop in a calm consultation office",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "88-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 53 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}

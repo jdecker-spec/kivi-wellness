@@ -210,3 +210,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Franchise buyers: required supplier and purchasing investigation, alternatives, recurring commitments and a decision record; distinct from broad cost totals. FTC consumer franchise guide reviewed Dec8 for general purchasing-control context; no specific Kivi supplier or investment terms claimed.
 - Topics follow Dec7 weekly coverage-gap hypotheses. No measured volume or fresh analytics claimed; preserve refreshed budget/survey guides and home redirects.
 - Distinct labeled generated illustrations, contextual links/backlinks, discovery CTA and dated metadata/schema. Avoid close midseason welcome or supplier-question variants next; rotate audiences.
+
+
+## December9 daily publication
+- HR: usable workplace wellness calendar architecture, entry types, access constraints, confirmation and change ownership. Distinct from launch pilot, budgets, champion roles and one-off invitation channels.
+- Nutrition professionals: missed-appointment follow-up workflow, fictional acknowledgment and response handling; distinct from ongoing between-appointment support and general onboarding. No cancellation terms, contact cadence, clinical protocol or automated feature invented.
+- Audience/search-intent hypotheses using Dec7 weekly plan and coverage inventory; no fresh analytics or measured volume claimed. Original process frameworks, not health/research/quantitative claims; no external source needed for these proposed methods.
+- Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dated metadata/schema, journal and sitemap. Avoid close calendar/missed-visit variants next; rotate audience.
