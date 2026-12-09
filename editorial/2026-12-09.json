@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-09",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/workplace-wellness-program-calendar-planning/",
@@ -32,5 +32,7 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "88-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 53 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+  "checks": "88-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 53 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Public HTTPS verification passed.",
+  "publication_commit": "c43a6f6",
+  "live_verification": "2026-12-09: both HTTPS articles and images, journal and sitemap returned 200; titles, canonical URLs, schema, publication dates, analytics and mobile-navigation references verified."
 }
