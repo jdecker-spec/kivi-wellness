@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-12",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/personal-trainer-exercise-video-feedback-workflow/",
@@ -37,5 +37,7 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "90-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 55 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+  "checks": "90-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 55 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Public HTTPS verification passed.",
+  "publication_commit": "55e63df",
+  "live_verification": "2026-12-12: both public HTTPS articles and images, journal index and sitemap HTTP200; metadata, canonical URLs, structured data, dates and analytics/navigation references verified."
 }
