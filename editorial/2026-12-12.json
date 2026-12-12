@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-12",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/personal-trainer-exercise-video-feedback-workflow/",
+      "title": "Exercise-video feedback for personal trainers: a clear review workflow",
+      "audience": "Trainers and coaching business owners",
+      "intent": "Define what clients submit, when you review it and how feedback becomes an agreed next step\u2014without turning video messages into unlimited coaching."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-advertising-fee-marketing-support-questions/",
+      "title": "Wellness franchise advertising fees and marketing support: what to ask",
+      "audience": "Franchise professionals and investors",
+      "intent": "Separate advertising contributions, local responsibilities and support deliverables before evaluating a wellness franchise marketing arrangement."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+      "reviewed": "2026-12-12",
+      "use": "General advertising contribution and Item11 context only; under 200 words derived. Original worksheet, no Kivi-specific fee or investment claim."
+    }
+  ],
+  "topic_basis": "Audience/search-intent hypotheses using Dec7 plan and coverage inventory; no fresh analytics or measured volume claimed.",
+  "images": [
+    {
+      "asset": "assets/personal-trainer-exercise-video-feedback-workflow.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-3c664906-49d8-41b1-887a-6d5cbec54e74.png",
+      "alt": "Editorial illustration of a personal trainer organizing feedback notes beside a tablet in a bright training studio",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-advertising-fee-marketing-support-questions.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-529a3055-7ee2-407e-8a43-b328b77d2627.png",
+      "alt": "Editorial illustration of a prospective business owner and adviser comparing blank marketing plans and budget folders at a meeting table",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "90-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 55 journal cards; both articles and index tested at 320px, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}

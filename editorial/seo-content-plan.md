@@ -217,3 +217,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Nutrition professionals: missed-appointment follow-up workflow, fictional acknowledgment and response handling; distinct from ongoing between-appointment support and general onboarding. No cancellation terms, contact cadence, clinical protocol or automated feature invented.
 - Audience/search-intent hypotheses using Dec7 weekly plan and coverage inventory; no fresh analytics or measured volume claimed. Original process frameworks, not health/research/quantitative claims; no external source needed for these proposed methods.
 - Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dated metadata/schema, journal and sitemap. Avoid close calendar/missed-visit variants next; rotate audience.
+
+
+## December12 daily publication
+- Trainers: exercise-video submission and feedback workflow, context brief, scope, response ownership and review capacity. Distinct from broad progress reports/caseload planning. No technique prescription or Kivi video/analysis feature claimed.
+- Franchise buyers: advertising contributions, local marketing responsibilities, support deliverables, approval questions and result definitions. Distinct from broad costs and supplier purchasing. FTC buyer guide reviewed Dec12 for general advertising/Item11 context only; no specific Kivi fee or support term invented.
+- Audience/search-intent hypotheses using Dec7 weekly plan and coverage inventory; no fresh analytics or measured volume claimed. Original frameworks and fictional examples.
+- Distinct labeled generated illustrations, contextual links/backlinks, discovery CTA, dated metadata/schema and sitemap. Avoid close video-review or advertising-fee variants next; rotate audiences. Exactly two posts for this run, no backdated catch-up.
