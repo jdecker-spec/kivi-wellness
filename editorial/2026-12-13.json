@@ -1,0 +1,37 @@
+{
+  "run_date": "2026-12-13",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/corporate-wellness-provider-renewal-review/",
+      "title": "Corporate wellness provider renewal: a practical review checklist",
+      "audience": "Companies and HR",
+      "intent": "Compare the agreed service with actual delivery, employee access and the next proposal before deciding whether to renew a wellness provider."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-service-partner-first-meeting-agenda/",
+      "title": "A first-meeting agenda for a potential wellness-service partner",
+      "audience": "Health professionals and practice leaders",
+      "intent": "Use a focused partner conversation to clarify service fit, responsibilities and the next evidence to review before making promises to clients."
+    }
+  ],
+  "sources": [],
+  "evidence": "Original educational operating frameworks and fictional examples; no medical, legal-rule, quantitative, ROI or unverified product claims.",
+  "topic_basis": "Audience/search-intent hypotheses using Dec7 plan and coverage inventory; no fresh analytics or measured volume.",
+  "images": [
+    {
+      "asset": "assets/corporate-wellness-provider-renewal-review.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-3139c74c-e6ae-4e67-8eba-56b4022548d5.png",
+      "alt": "Editorial illustration of HR colleagues comparing program review cards and service folders at a light oak table",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-service-partner-first-meeting-agenda.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-22da16a4-f9f1-4a8a-88e2-a5045abb3608.png",
+      "alt": "Editorial illustration of two wellness practice leaders discussing blank service cards in a welcoming office lounge",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "92-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 57 journal cards; both articles and index tested at actual 400px viewport (Chrome minimum; requested 320px was clamped), images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}
+

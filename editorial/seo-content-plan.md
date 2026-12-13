@@ -224,3 +224,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Franchise buyers: advertising contributions, local marketing responsibilities, support deliverables, approval questions and result definitions. Distinct from broad costs and supplier purchasing. FTC buyer guide reviewed Dec12 for general advertising/Item11 context only; no specific Kivi fee or support term invented.
 - Audience/search-intent hypotheses using Dec7 weekly plan and coverage inventory; no fresh analytics or measured volume claimed. Original frameworks and fictional examples.
 - Distinct labeled generated illustrations, contextual links/backlinks, discovery CTA, dated metadata/schema and sitemap. Avoid close video-review or advertising-fee variants next; rotate audiences. Exactly two posts for this run, no backdated catch-up.
+
+
+## December13 daily publication
+- HR: provider renewal review comparing agreed scope, delivery, access and next proposal. Distinct decision intent from initial selection, employee feedback collection and budget approval. No contract rights, deadlines or ROI calculation.
+- Health professionals/practice leaders: exploratory wellness service partner meeting agenda using fictional inquiry scenario and responsibility questions. Distinct from established team handoffs and initial service definition. No clinical referral protocol, compensation scheme or Kivi network/integration claim.
+- Audience/search-intent hypotheses informed by Dec7 plan and coverage inventory; no fresh analytics or measured volume. Original process frameworks, not medical/legal/quantitative guidance.
+- Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dates/schema and sitemap. Exactly two current-date posts; avoid close renewal/partner-meeting variants next and rotate audience.
