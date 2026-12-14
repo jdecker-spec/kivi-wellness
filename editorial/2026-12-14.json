@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-14",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/sports-team-wellness-software-pilot-scorecard/",
+      "title": "A sports-team wellness software pilot scorecard for coaches",
+      "audience": "Sports teams and program leaders",
+      "intent": "Define the workflow a team software pilot must demonstrate, record practical friction and make a clear decision about the next rollout step."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-site-visit-checklist/",
+      "title": "A wellness franchise site-visit checklist for prospective owners",
+      "audience": "Franchise professionals and investors",
+      "intent": "Turn an in-person visit into useful operating observations, separate what you saw from what you were told and identify the documents to review next."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+      "reviewed": "2026-12-14",
+      "use": "General outlet-visit investigation context only; original observation worksheet, no Kivi terms or financial claim."
+    }
+  ],
+  "topic_basis": "Audience/search-intent hypotheses using saved Dec7 plan and existing coverage; no fresh analytics or measured volume; separate from later Monday review.",
+  "images": [
+    {
+      "asset": "assets/sports-team-wellness-software-pilot-scorecard.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-c088cc76-7564-4a57-b54e-4c7234cf89ed.png",
+      "alt": "Editorial illustration of a coach and team coordinator reviewing a blank checklist beside a tablet at a sports field",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-site-visit-checklist.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-3d0b949e-e089-440c-b6c7-3b69f1ded1d2.png",
+      "alt": "Editorial illustration of prospective wellness business owners observing a welcoming reception space with a blank visit notebook",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "94-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 59 journal cards; both articles and index tested at actual 500px viewport (Chrome clamped the 400px request), images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}
+

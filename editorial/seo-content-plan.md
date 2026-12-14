@@ -231,3 +231,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Health professionals/practice leaders: exploratory wellness service partner meeting agenda using fictional inquiry scenario and responsibility questions. Distinct from established team handoffs and initial service definition. No clinical referral protocol, compensation scheme or Kivi network/integration claim.
 - Audience/search-intent hypotheses informed by Dec7 plan and coverage inventory; no fresh analytics or measured volume. Original process frameworks, not medical/legal/quantitative guidance.
 - Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dates/schema and sitemap. Exactly two current-date posts; avoid close renewal/partner-meeting variants next and rotate audience.
+
+
+## December14 daily publication
+- Teams/coaches: bounded software pilot operating scorecard, test evidence, untested requirements and rollout decision. Distinct from pre-purchase demo and weekly check-in design. No free trial, pilot package, automated score or outcome claimed.
+- Franchise buyers: site-visit observation checklist distinguishing direct observation, host explanation and unresolved questions; distinct from owner interviews and financial worksheets. FTC buyer guide reviewed Dec14 for general outlet-visit context only. No Kivi tour/location availability or financial results claimed.
+- Audience/search-intent hypotheses informed by saved Dec7 weekly plan and coverage inventory. No fresh analytics or measured volume. Daily run precedes separate Monday review; preserve subsequent weekly changes.
+- Distinct labeled generated WebP illustrations, original examples, internal links/backlinks, discovery CTA, dates/schema and sitemap. Exactly two current-date posts; avoid close pilot-scorecard/site-tour variants next and rotate audience.
