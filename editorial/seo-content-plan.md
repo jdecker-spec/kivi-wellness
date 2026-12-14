@@ -238,3 +238,13 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Franchise buyers: site-visit observation checklist distinguishing direct observation, host explanation and unresolved questions; distinct from owner interviews and financial worksheets. FTC buyer guide reviewed Dec14 for general outlet-visit context only. No Kivi tour/location availability or financial results claimed.
 - Audience/search-intent hypotheses informed by saved Dec7 weekly plan and coverage inventory. No fresh analytics or measured volume. Daily run precedes separate Monday review; preserve subsequent weekly changes.
 - Distinct labeled generated WebP illustrations, original examples, internal links/backlinks, discovery CTA, dates/schema and sitemap. Exactly two current-date posts; avoid close pilot-scorecard/site-tour variants next and rotate audience.
+
+
+## December 14 weekly SEO/AEO review
+- Intended window Dec5–11 vs Nov28–Dec4; fresh GSC/GA4 metrics unknown. GSC Wizard payment_required; Windsor has no Kivi analytics connections; browser approval review blocked shared-window reads exposing unrelated private tabs. Need a task-only Google reporting window. No new volumes, conversions, rankings or attribution claimed.
+- Independent source audit: capacity app page had poetic H1/minimal explanation and a self-link; health-professional app page lacked a concrete first evaluation answer. Refreshed these two existing pages with clear answers, fictional use-context and contextual journal links. Target audiences: team/client leaders seeking capacity meaning, and health professionals evaluating a wellness follow-through workflow.
+- Titles/descriptions/OG/WebPage schema and targeted sitemap dates synchronized. 94-page audit passed; exact CSS/scripts preserved. Fresh visual responsive check blocked; no layout change. All59articles and today's daily run preserved; weekly adds no posts.
+- Priority: obtain actual settled Google reports, inspect service-page/recent-post indexing, and measure existing Dec7 budget/survey changes before further search-driven edits. Historical Dec7 baseline is not current-week data.
+- Candidate editorial gaps to investigate, not established opportunities: coach-departure staff access review; ongoing franchise support issue questions. Check existing handoff/training coverage before writing and verify primary sources and current capabilities. Avoid close budget/survey/pilot/site-tour variants.
+- Full evidence and limitations: editorial/weekly-2026-12-14.md.
+
