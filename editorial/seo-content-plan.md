@@ -248,3 +248,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Candidate editorial gaps to investigate, not established opportunities: coach-departure staff access review; ongoing franchise support issue questions. Check existing handoff/training coverage before writing and verify primary sources and current capabilities. Avoid close budget/survey/pilot/site-tour variants.
 - Full evidence and limitations: editorial/weekly-2026-12-14.md.
 
+
+
+## December15 daily publication
+- Trainers: one-visit session-note template, factual example and continuity; distinct from period-based progress report and exercise-video review. No clinical record standard, retention period or Kivi note automation claim.
+- Nutrition professionals: discussing client-shared online advice, identifying the claim/source and appropriate next review. Distinct from authoring resources or dietary coaching prescriptions. MedlinePlus primary guidance reviewed Dec15; limited attributed source-evaluation summary, original conversation framework. No diet/supplement/treatment recommendation.
+- Audience/search-intent hypotheses using Dec14 partial review and inventory. Fresh Google metrics remain unknown; no volumes/ranking/causal uplift asserted. Preserve Dec14 capacity/professional page changes.
+- Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dates/schema and sitemap. Exactly two current-date articles; avoid close session-note or online-advice conversation variants next; rotate audience.

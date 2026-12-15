@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-15",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/personal-training-session-notes-template/",
+      "title": "A personal training session notes template that supports the next visit",
+      "audience": "Trainers and coaching business owners",
+      "intent": "Record the session purpose, relevant observations, client perspective and agreed next step in a concise coaching note you can use at the next visit."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/nutrition-coaching-online-advice-client-conversation/",
+      "title": "When a nutrition client brings conflicting online advice: a conversation guide",
+      "audience": "Nutrition professionals",
+      "intent": "Turn a confusing nutrition post into a focused conversation: identify the claim, examine the source and clarify what needs appropriate professional review."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://medlineplus.gov/evaluatinghealthinformation.html",
+      "reviewed": "2026-12-15",
+      "use": "Source evaluation and appropriate provider discussion; under200words derived. Original conversation framework, no individualized dietary advice."
+    }
+  ],
+  "topic_basis": "Audience/search-intent hypotheses using Dec14 partial review and inventory; fresh Google metrics unknown.",
+  "images": [
+    {
+      "asset": "assets/personal-training-session-notes-template.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-3d496edb-6776-4576-bbde-c56920963e1e.png",
+      "alt": "Editorial illustration of a trainer writing in a session notebook beside resistance bands on an oak studio bench",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/nutrition-coaching-online-advice-client-conversation.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-91724b0d-c2d3-4003-bdd8-0968408b0984.png",
+      "alt": "Editorial illustration of a nutrition professional and an adult client discussing an abstract article on a tablet in a welcoming office",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "96-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 61 journal cards; both articles and index tested at actual 500px viewport (Chrome clamped the 400px request), images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}
+
