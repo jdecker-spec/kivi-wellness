@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-16",
-  "status": "prepared",
+  "status": "published",
   "posts": [
     {
       "url": "https://kiviwellness.com/blog/employee-wellness-program-invitation-email-template/",
@@ -37,5 +37,6 @@
       "type": "AI-generated editorial illustration, visibly labeled"
     }
   ],
-  "checks": "98-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 63 journal cards; both articles and index tested at an observed 500px viewport, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+  "checks": "98-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 63 journal cards; both articles and index tested at an observed 500px viewport, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live HTTPS verification passed: both articles, both images, journal index and sitemap return HTTP 200; metadata, canonicals, publication dates and schema verified.",
+  "publication_commit": "c4534a2"
 }
