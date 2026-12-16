@@ -255,3 +255,10 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Nutrition professionals: discussing client-shared online advice, identifying the claim/source and appropriate next review. Distinct from authoring resources or dietary coaching prescriptions. MedlinePlus primary guidance reviewed Dec15; limited attributed source-evaluation summary, original conversation framework. No diet/supplement/treatment recommendation.
 - Audience/search-intent hypotheses using Dec14 partial review and inventory. Fresh Google metrics remain unknown; no volumes/ranking/causal uplift asserted. Preserve Dec14 capacity/professional page changes.
 - Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dates/schema and sitemap. Exactly two current-date articles; avoid close session-note or online-advice conversation variants next; rotate audience.
+
+
+## December16 daily publication
+- HR: employee wellness invitation email templates for a session, resource and service; practical copy and destination review. Distinct from calendar architecture, shift access and program ownership. Original fictional copy, no open-rate or health outcome claims.
+- Franchise buyers: ongoing issue-resolution questions and fictional support walkthrough; distinct from staff training curriculum, supplier obligations and owner interviews. Follows Dec14 candidate gap; FTC Item11 guide reviewed Dec16 for general context only. No Kivi support channel, response time or package invented.
+- Audience/search-intent hypotheses using Dec14 partial review and coverage inventory; fresh Google metrics remain unknown. Preserve Dec14 core-page improvements and all existing posts.
+- Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dated metadata/schema and sitemap. Exactly two current-date articles; avoid close invitation/support-escalation variants next and rotate audience.

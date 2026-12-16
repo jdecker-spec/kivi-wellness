@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-16",
+  "status": "prepared",
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/employee-wellness-program-invitation-email-template/",
+      "title": "Employee wellness program invitation emails: three templates to adapt",
+      "audience": "Companies and HR",
+      "intent": "Write a clear invitation that explains the offer, who can use it and the next step. Adapt templates for a live session, a resource or an ongoing service."
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-ongoing-support-issue-questions/",
+      "title": "Ongoing wellness franchise support: how to ask about issue resolution",
+      "audience": "Franchise professionals and investors",
+      "intent": "Look beyond the phrase ongoing support. Ask how an operating question is reported, assigned, followed up and resolved before evaluating a franchise opportunity."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+      "reviewed": "2026-12-16",
+      "use": "General Item11 ongoing training/troubleshooting context only; original workflow questions; no specific Kivi term asserted."
+    }
+  ],
+  "topic_basis": "Audience/search-intent hypotheses using Dec14 partial review and coverage inventory; fresh metrics unknown.",
+  "images": [
+    {
+      "asset": "assets/employee-wellness-program-invitation-email-template.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-eb48ce39-341e-4867-ab80-42abaae21d64.png",
+      "alt": "Editorial illustration of an invitation letter, envelope and abstract email screen on a bright office desk",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    },
+    {
+      "asset": "assets/wellness-franchise-ongoing-support-issue-questions.webp",
+      "original": "C:/Users/justi/.codex/generated_images/01a1c45d-dafd-7890-a15f-09c4d20f611e/exec-9dc5918d-9651-49c2-8ef3-d7fbcfbd3d34.png",
+      "alt": "Editorial illustration of a wellness business operator reviewing an issue checklist with a support colleague on an abstract video call",
+      "type": "AI-generated editorial illustration, visibly labeled"
+    }
+  ],
+  "checks": "98-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 63 journal cards; both articles and index tested at an observed 500px viewport, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}
