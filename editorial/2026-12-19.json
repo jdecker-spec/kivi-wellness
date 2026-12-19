@@ -1,0 +1,25 @@
+{
+  "run_date": "2026-12-19",
+  "status": "prepared",
+  "topic_basis": "December 14 editorial review, coverage inventory and audience hypotheses.",
+  "sources": [],
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/sports-team-coach-departure-access-checklist/",
+      "title": "Coach departure checklist for sports teams and clubs",
+      "audience": "Team leaders and coaches",
+      "intent": "Plan a coach\u2019s departure by assigning the next owner, reviewing staff access and giving athletes one clear place to go for team updates.",
+      "image": "assets/sports-team-coach-departure-access-checklist.webp",
+      "alt": "Illustration of two coaches handing over a clipboard beside an outdoor basketball court"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/personal-training-rescheduling-policy-template/",
+      "title": "Personal training rescheduling policy template for independent trainers",
+      "audience": "Trainers",
+      "intent": "Write a personal training rescheduling policy that explains how clients request a change, when a new time is confirmed and how exceptions are handled.",
+      "image": "assets/personal-training-rescheduling-policy-template.webp",
+      "alt": "Illustration of a personal trainer reviewing a weekly calendar at a gym desk"
+    }
+  ],
+  "checks": "100-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 65 journal cards; both articles and index checked at an observed 364px viewport, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}

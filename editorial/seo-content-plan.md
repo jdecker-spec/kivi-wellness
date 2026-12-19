@@ -262,3 +262,9 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Franchise buyers: ongoing issue-resolution questions and fictional support walkthrough; distinct from staff training curriculum, supplier obligations and owner interviews. Follows Dec14 candidate gap; FTC Item11 guide reviewed Dec16 for general context only. No Kivi support channel, response time or package invented.
 - Audience/search-intent hypotheses using Dec14 partial review and coverage inventory; fresh Google metrics remain unknown. Preserve Dec14 core-page improvements and all existing posts.
 - Distinct labeled generated WebP illustrations, contextual links/backlinks, discovery CTA, dated metadata/schema and sitemap. Exactly two current-date articles; avoid close invitation/support-escalation variants next and rotate audience.
+
+## December 19 daily publication
+
+- Sports clubs: coach departure and staff access review with an interim owner, test task and family message. Distinct from temporary session coverage and routine weekly handoffs.
+- Trainers: appointment rescheduling policy with a client-facing template and a single-session versus recurring-booking example. Distinct from waitlist management and post-pause reengagement.
+- Audience and search intent hypotheses from December 14 review and current inventory. Fresh Search Console and Analytics results are unavailable. Both pieces are original operational examples without medical, legal or quantitative claims.
