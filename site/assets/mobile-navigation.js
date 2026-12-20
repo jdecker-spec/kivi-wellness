@@ -26,3 +26,20 @@
  mobile.addEventListener('change',()=>{if(header.classList.contains('menu-open'))setOpen(false,false);else closeGroups()});
  window.addEventListener('resize',()=>{if(header.classList.contains('menu-open'))header.style.setProperty('--mobile-nav-top',Math.ceil(header.getBoundingClientRect().bottom)+'px')});
 })();
+// Keep download destinations available on all pages, including the journal.
+(() => {
+  const overview = document.querySelector('.nav-dropdown a[href="/kivi-wellness-app/"]');
+  overview?.insertAdjacentHTML('afterend', '<a href="https://apps.apple.com/us/app/kiviwellness/id6788135329">Download on the App Store</a><a href="https://play.google.com/store/apps/details?id=com.kiviwellness.app">Get it on Google Play</a>');
+  document.querySelector('footer .footer-top > div')?.insertAdjacentHTML('beforeend', '<div class="store-links" role="group" aria-label="Download Kivi Wellness"><a href="https://apps.apple.com/us/app/kiviwellness/id6788135329"><small>Download on the</small>App Store</a><a href="https://play.google.com/store/apps/details?id=com.kiviwellness.app"><small>Get it on</small>Google Play</a></div>');
+})();
+
+// Keep the mobile download action within reach while reading trainer plans.
+if (document.querySelector('main.coaching')) {
+  const action = document.querySelector('.mobile-connect');
+  const stores = document.querySelector('.buyer-hero .store-links');
+  if (action && stores) {
+    stores.id = 'download';
+    action.href = '#download';
+    action.textContent = 'Get app';
+  }
+}
