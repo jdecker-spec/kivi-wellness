@@ -1,0 +1,25 @@
+{
+  "run_date": "2026-12-20",
+  "status": "prepared",
+  "topic_basis": "December 14 editorial review, coverage inventory and audience hypotheses.",
+  "sources": [],
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/grocery-budget-conversation-worksheet-nutrition-coaching/",
+      "title": "A grocery budget worksheet for nutrition coaching conversations",
+      "audience": "Nutrition professionals",
+      "intent": "Use a grocery budget worksheet to learn where a client shops, what they can use and which planning change feels realistic for their household.",
+      "image": "assets/grocery-budget-conversation-worksheet-nutrition-coaching.webp",
+      "alt": "Illustration of groceries, a calculator and a clipboard on an oak table"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/employee-wellness-provider-transition-checklist/",
+      "title": "Employee wellness provider transition checklist for HR",
+      "audience": "Companies and HR",
+      "intent": "Plan the last day with an outgoing wellness provider, confirm the first day of the new arrangement and give employees clear instructions for the gap.",
+      "image": "assets/employee-wellness-provider-transition-checklist.webp",
+      "alt": "Illustration of two appointment schedules beside a notebook on an office table"
+    }
+  ],
+  "checks": "102-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 67 journal cards; both articles and index checked at an observed 364px viewport, images loaded, CTA within viewport, no horizontal overflow; viewport reset. Live verification pending."
+}

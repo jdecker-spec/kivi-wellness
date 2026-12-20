@@ -268,3 +268,9 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Sports clubs: coach departure and staff access review with an interim owner, test task and family message. Distinct from temporary session coverage and routine weekly handoffs.
 - Trainers: appointment rescheduling policy with a client-facing template and a single-session versus recurring-booking example. Distinct from waitlist management and post-pause reengagement.
 - Audience and search intent hypotheses from December 14 review and current inventory. Fresh Search Console and Analytics results are unavailable. Both pieces are original operational examples without medical, legal or quantitative claims.
+
+## December 20 daily publication
+
+- Nutrition professionals: grocery budget conversation worksheet with a client-led trial and follow-up. Distinct from food diary review and group workshop planning.
+- HR: switch wellness providers using a handover timeline, existing booking review and employee message. Distinct from the renewal decision or launch invitation.
+- Audience and search intent hypotheses from December 14 review and current inventory. Fresh Search Console and Analytics results are unavailable. Both pieces are original operational examples without medical, legal or quantitative claims.
