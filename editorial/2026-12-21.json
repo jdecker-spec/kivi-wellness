@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-21",
-  "status": "prepared",
+  "status": "published",
   "topic_basis": "December 14 editorial review, coverage inventory and audience hypotheses.",
   "sources": [
     "https://medlineplus.gov/talkingwithyourdoctor.html"
@@ -31,5 +31,6 @@
       "alt": "Illustration of a blank notebook and glasses ready for appointment notes"
     }
   ],
-  "checks": "105-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 70 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. Live verification pending."
+  "checks": "105-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 70 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. All three articles, images, journal and sitemap verified live.",
+  "publication_commit": "d40eacd"
 }
