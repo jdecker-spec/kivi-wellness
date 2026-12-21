@@ -279,3 +279,9 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 
 - Opening-day franchise rehearsal, shared sports equipment checkout, and a MedlinePlus-sourced preventive visit preparation checklist.
 - Audience and search intent hypotheses from December 14 review and current inventory. Fresh Search Console and Analytics results are unavailable. Preventive care guidance is educational and sourced.
+
+## December 21 weekly review
+- Search Console December 10–16 vs December 3–9: 12 vs 9 clicks, 577 vs 562 impressions. HR calendar guide 42 vs 2 impressions, zero clicks in both. Updated the existing guide for calendar template intent.
+- Preserve running consultation and athlete check-in query targets. Check the calendar guide after recrawl before creating related content.
+- Editorial hypotheses: employee wellness registration accessibility (HR), and how to discuss receiving screening results (preventive care). Keep topics distinct from the calendar and preventive visit preparation guides. Verify health facts with primary sources.
+- See editorial/weekly-2026-12-21.md for indexing, GA4 and measurement limits.
