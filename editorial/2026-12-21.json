@@ -1,0 +1,35 @@
+{
+  "run_date": "2026-12-21",
+  "status": "prepared",
+  "topic_basis": "December 14 editorial review, coverage inventory and audience hypotheses.",
+  "sources": [
+    "https://medlineplus.gov/talkingwithyourdoctor.html"
+  ],
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/wellness-franchise-studio-opening-day-walkthrough/",
+      "title": "How to run an opening-day walkthrough for a wellness franchise",
+      "audience": "Franchise professionals and investors",
+      "intent": "Rehearse a first client visit before opening your wellness studio and give every unresolved issue an owner and a retest.",
+      "image": "assets/wellness-franchise-studio-opening-day-walkthrough.webp",
+      "alt": "Illustration of keys and a floor plan on a table in an empty studio"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/sports-team-shared-equipment-checkout-template/",
+      "title": "Shared equipment checkout template for sports teams",
+      "audience": "Team leaders and coaches",
+      "intent": "Create a simple equipment checkout and return process for teams sharing a facility or kit.",
+      "image": "assets/sports-team-shared-equipment-checkout-template.webp",
+      "alt": "Illustration of a sports equipment cabinet with colored bins and a checkout clipboard"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/prepare-for-preventive-care-visit-checklist/",
+      "title": "How to prepare for a preventive care visit",
+      "audience": "Preventive care",
+      "intent": "Use a simple checklist to prepare for a preventive visit, ask about screening decisions and leave with clear follow-up steps.",
+      "image": "assets/prepare-for-preventive-care-visit-checklist.webp",
+      "alt": "Illustration of a blank notebook and glasses ready for appointment notes"
+    }
+  ],
+  "checks": "105-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 70 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. Live verification pending."
+}
