@@ -1,0 +1,35 @@
+{
+  "run_date": "2026-12-22",
+  "status": "prepared",
+  "topic_basis": "December 21 weekly review and coverage gaps, without inferred query volumes.",
+  "sources": [
+    "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/"
+  ],
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/employee-wellness-registration-accessibility-checklist/",
+      "title": "Employee wellness registration accessibility checklist",
+      "audience": "Companies and HR",
+      "intent": "Test whether employees can find, complete and confirm wellness registration across devices and work schedules.",
+      "image": "assets/employee-wellness-registration-accessibility-checklist.webp",
+      "alt": "Illustration of a laptop with a registration checklist"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/personal-training-package-change-conversation/",
+      "title": "How to discuss a personal training package change with a client",
+      "audience": "Trainers",
+      "intent": "Review a proposed change in coaching frequency, between-session support or service scope and confirm what happens next.",
+      "image": "assets/personal-training-package-change-conversation.webp",
+      "alt": "Illustration of two coaching worksheets and a weekly planner on a gym desk"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/screening-results-follow-up-questions/",
+      "title": "What to ask about follow-up after a screening test",
+      "audience": "Preventive care",
+      "intent": "Find out how screening results will arrive, who will explain them and when to follow up if you have not heard.",
+      "image": "assets/screening-results-follow-up-questions.webp",
+      "alt": "Illustration of a phone, closed notebook and glasses on a table"
+    }
+  ],
+  "checks": "108-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 73 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. Live verification pending."
+}

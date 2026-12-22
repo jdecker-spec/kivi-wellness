@@ -285,3 +285,6 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 - Preserve running consultation and athlete check-in query targets. Check the calendar guide after recrawl before creating related content.
 - Editorial hypotheses: employee wellness registration accessibility (HR), and how to discuss receiving screening results (preventive care). Keep topics distinct from the calendar and preventive visit preparation guides. Verify health facts with primary sources.
 - See editorial/weekly-2026-12-21.md for indexing, GA4 and measurement limits.
+
+## December 22 daily publication
+- HR registration accessibility, trainer package-change conversations, and preventive screening result follow-up. The first and third address editorial gaps identified December 21. The third cites MedlinePlus.
