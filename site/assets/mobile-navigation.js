@@ -1,4 +1,4 @@
-// Inquiry forms use FormSubmit's background API; native POST remains a no-JS fallback.
+// Inquiry forms submit to Kivi's private storage; FormSubmit native POST is the no-JS fallback.
 (function(){
  'use strict';
  if(!window.fetch||!window.AbortController||!window.FormData)return;
@@ -10,7 +10,7 @@
   if(destination.origin!=='https://formsubmit.co')return;
   const endpoint='/api/inquiry';
   form.dataset.kiviInquiryReady='true';
-  form.dataset.kiviInquiryMode='server-relay';
+  form.dataset.kiviInquiryMode='stored-inquiry';
   const original=button.innerHTML, originalOpacity=button.style.opacity, originalCursor=button.style.cursor;
   let status=form.querySelector('[role="status"]');
   if(!status){status=document.createElement('p');button.after(status);}
@@ -50,11 +50,11 @@
     const result=await response.json();
     if(result.success!==true&&result.success!=='true')throw new Error('Not confirmed');
     confirmed=true;
-    message('Your inquiry was accepted. Thank you for connecting with Kivi!',false);
+    message('Your inquiry was received. Thank you for connecting with Kivi!',false);
     try{sessionStorage.setItem('kivi-lead-pending',String(Date.now()))}catch(e){}
     location.assign('/thank-you/');
    }catch(error){
-    message(error.name==='AbortError'?'The form service did not respond in time. We cannot confirm whether your inquiry was sent. Please email us directly or try again.':'We could not confirm your inquiry. Your details are still here. Please try again or email us directly.',true);
+    message(error.name==='AbortError'?'The form service did not respond in time. We cannot confirm whether your inquiry was received. Please email us directly or try again.':'We could not confirm your inquiry. Your details are still here. Please try again or email us directly.',true);
    }finally{
     clearTimeout(timer);
     if(!confirmed)restore();

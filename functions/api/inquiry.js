@@ -1,4 +1,4 @@
-// Kivi inquiry relay: allow only the known form routes, never expose visitor data in logs.
+// Kivi inquiries: persist before acknowledging; email is a best-effort notification.
 const ENDPOINT='https://formsubmit.co/ajax/c1ffc804e0e70cecd4b682ab8a864452';
 const HOSTS=new Set(['kiviwellness.com','www.kiviwellness.com','kivi-wellness.pages.dev']);
 const AUDIENCES={
@@ -43,13 +43,25 @@ export async function onRequest(context){
    data.market=field(fields,'market',100);data.question=field(fields,'question',350);
   }
  }catch(e){return reply(400,{success:false});}
- const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),12000);
+ const db=context.env.INQUIRIES_DB;
+ if(!db)return reply(503,{success:false,reason:'storage_unavailable'});
+ let id;
  try{
-  const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json','Origin':url.origin,'Referer':data._url},body:JSON.stringify(data),signal:controller.signal,redirect:'error'});
-  if(!response.ok)return reply(502,{success:false,reason:'delivery_rejected'});
-  const result=await response.json();
-  if(result.success!==true&&result.success!=='true')return reply(502,{success:false,reason:'delivery_unconfirmed'});
+  const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(data)+'|'+Math.floor(Date.now()/600000)));
+  id=Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('');
+  await db.prepare("CREATE TABLE IF NOT EXISTS inquiries (id TEXT PRIMARY KEY, received_at TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, interest TEXT NOT NULL, organization TEXT, audience TEXT, market TEXT, question TEXT, source TEXT NOT NULL, notification_status TEXT NOT NULL)").run();
+  const saved=await db.prepare("INSERT OR IGNORE INTO inquiries (id,received_at,name,email,interest,organization,audience,market,question,source,notification_status) VALUES (?,?,?,?,?,?,?,?,?,?,?)").bind(id,new Date().toISOString(),data.name,data.email,data.interest,data.organization||null,data.audience||null,data.market||null,data.question||null,data._url,'pending').run();
+  if(!saved.success)throw new Error('Storage failed');
+  if(saved.meta.changes===1)context.waitUntil(notify(db,id,data,url.origin));
   return reply(200,{success:true});
- }catch(e){return reply(503,{success:false,reason:e.name==='AbortError'?'delivery_timeout':'delivery_unavailable'});}
- finally{clearTimeout(timer);}
+ }catch(e){return reply(503,{success:false,reason:'storage_unavailable'});}
+}
+async function notify(db,id,data,origin){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+ let status='unconfirmed';
+ try{
+  const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json','Origin':origin,'Referer':data._url},body:JSON.stringify(data),signal:controller.signal,redirect:'error'});
+  if(response.ok){const result=await response.json();if(result.success===true||result.success==='true')status='provider_accepted';}
+ }catch(e){}finally{clearTimeout(timer);}
+ try{await db.prepare("UPDATE inquiries SET notification_status=? WHERE id=?").bind(status,id).run();}catch(e){}
 }
