@@ -1,75 +1,68 @@
-
-// Inquiry submission feedback is functional, not analytics, and runs regardless of consent.
-// Native POST and FormSubmit's spam verification remain intact.
+// Inquiry forms use FormSubmit's background API; native POST remains a no-JS fallback.
 (function(){
  'use strict';
+ if(!window.fetch||!window.AbortController||!window.FormData)return;
  document.querySelectorAll('form[action^="https://formsubmit.co/"]').forEach(form=>{
   if(form.dataset.kiviInquiryReady)return;
   const button=form.querySelector('button[type="submit"]');
   if(!button)return;
+  const destination=new URL(form.action);
+  if(destination.origin!=='https://formsubmit.co')return;
+  const endpoint=destination.origin+'/ajax'+destination.pathname;
   form.dataset.kiviInquiryReady='true';
-  const original=button.innerHTML;
-  const originalOpacity=button.style.opacity;
-  const originalCursor=button.style.cursor;
-  const hint=document.createElement('p');
-  hint.className='notice';
-  hint.style.fontSize='14px';
-  hint.style.margin='0';
-  hint.style.lineHeight='1.6';
-  hint.textContent='After you submit, a spam verification page may open. Please complete the verification and wait for the Kivi thank-you page.';
-  button.before(hint);
+  form.dataset.kiviInquiryMode='background';
+  const original=button.innerHTML, originalOpacity=button.style.opacity, originalCursor=button.style.cursor;
   let status=form.querySelector('[role="status"]');
   if(!status){status=document.createElement('p');button.after(status);}
-  status.setAttribute('role','status');
-  status.setAttribute('aria-live','polite');
-  status.setAttribute('aria-atomic','true');
-  status.style.margin='0';
-  status.style.fontSize='14px';
-  status.style.lineHeight='1.6';
-  let pending=false,timer;
+  status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.setAttribute('aria-atomic','true');
+  status.style.margin='0';status.style.fontSize='14px';status.style.lineHeight='1.6';
+  let pending=false;
   function message(text,showEmail){
    status.textContent=text;
    if(showEmail){
     status.appendChild(document.createTextNode(' You can also email '));
-    const link=document.createElement('a');
-    link.href='mailto:justin@kiviwellness.com';
-    link.textContent='justin@kiviwellness.com';
-    link.style.textDecoration='underline';
-    status.appendChild(link);
-    status.appendChild(document.createTextNode(' directly.'));
+    const link=document.createElement('a');link.href='mailto:justin@kiviwellness.com';link.textContent='justin@kiviwellness.com';link.style.textDecoration='underline';
+    status.appendChild(link);status.appendChild(document.createTextNode(' directly.'));
    }
   }
-  function reset(){
-   clearTimeout(timer);
-   pending=false;
-   button.disabled=false;
-   button.innerHTML=original;
-   button.style.opacity=originalOpacity;
-   button.style.cursor=originalCursor;
-   status.textContent='';
+  function restore(){
+   pending=false;button.disabled=false;button.innerHTML=original;button.style.opacity=originalOpacity;button.style.cursor=originalCursor;
   }
-  window.addEventListener('pageshow',reset);
-  form.addEventListener('submit',event=>{
+  window.addEventListener('pageshow',event=>{if(event.persisted){restore();status.textContent='';}});
+  form.addEventListener('submit',async event=>{
    if(event.defaultPrevented)return;
-   if(pending){event.preventDefault();return;}
-   if(navigator.onLine===false){
-    event.preventDefault();
-    message('You appear to be offline. Reconnect and try again; your details are still here.',true);
-    return;
+   event.preventDefault();
+   if(pending)return;
+   if(navigator.onLine===false){message('You appear to be offline. Reconnect and try again; your details are still here.',true);return;}
+   const fields=Object.fromEntries(new FormData(form).entries());
+   if(fields._honey){message('Please refresh the page and try again.',true);return;}
+   delete fields._next;
+   fields._captcha='false';
+   fields._url=location.origin+location.pathname;
+   pending=true;button.disabled=true;button.textContent='Sending your inquiry…';button.style.opacity='.75';button.style.cursor='wait';
+   message('Sending your inquiry. Please wait for confirmation.',false);
+   const controller=new AbortController();
+   const timer=setTimeout(()=>controller.abort(),18000);
+   let confirmed=false;
+   try{
+    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(fields),signal:controller.signal,credentials:'omit',cache:'no-store',redirect:'error'});
+    if(!response.ok)throw new Error('Not accepted');
+    const result=await response.json();
+    if(result.success!==true&&result.success!=='true')throw new Error('Not confirmed');
+    confirmed=true;
+    message('Your inquiry was accepted. Thank you for connecting with Kivi!',false);
+    try{sessionStorage.setItem('kivi-lead-pending',String(Date.now()))}catch(e){}
+    location.assign('/thank-you/');
+   }catch(error){
+    message(error.name==='AbortError'?'The form service did not respond in time. We cannot confirm whether your inquiry was sent. Please email us directly or try again.':'We could not confirm your inquiry. Your details are still here. Please try again or email us directly.',true);
+   }finally{
+    clearTimeout(timer);
+    if(!confirmed)restore();
    }
-   pending=true;
-   button.disabled=true;
-   button.textContent='Opening verification…';
-   button.style.opacity='.75';
-   button.style.cursor='wait';
-   message('Please wait. Complete the spam verification if prompted. Your inquiry is not confirmed until you see the thank-you page.',false);
-   timer=setTimeout(()=>{
-    message('Still waiting for the verification page. If it does not open, your inquiry may not have been sent.',true);
-   },12000);
-   // Do not intercept or retry the native form submission.
   },true);
  });
 })();
+
 
 (function(){
  const header=document.querySelector('header.nav'),menu=header&&header.querySelector('.links'),toggle=header&&header.querySelector('.mobile-menu-toggle');
