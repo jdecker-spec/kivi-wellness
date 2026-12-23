@@ -8,9 +8,9 @@
   if(!button)return;
   const destination=new URL(form.action);
   if(destination.origin!=='https://formsubmit.co')return;
-  const endpoint=destination.origin+'/ajax'+destination.pathname;
+  const endpoint='/api/inquiry';
   form.dataset.kiviInquiryReady='true';
-  form.dataset.kiviInquiryMode='background';
+  form.dataset.kiviInquiryMode='server-relay';
   const original=button.innerHTML, originalOpacity=button.style.opacity, originalCursor=button.style.cursor;
   let status=form.querySelector('[role="status"]');
   if(!status){status=document.createElement('p');button.after(status);}
@@ -45,7 +45,7 @@
    const timer=setTimeout(()=>controller.abort(),18000);
    let confirmed=false;
    try{
-    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(fields),signal:controller.signal,credentials:'omit',cache:'no-store',redirect:'error'});
+    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(fields),signal:controller.signal,credentials:'same-origin',cache:'no-store',redirect:'error'});
     if(!response.ok)throw new Error('Not accepted');
     const result=await response.json();
     if(result.success!==true&&result.success!=='true')throw new Error('Not confirmed');
