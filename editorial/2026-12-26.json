@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-26",
-  "status": "prepared",
+  "status": "published",
   "topic_basis": "December 21 weekly review and coverage gaps, without inferred query volumes.",
   "sources": [
     "https://www.cdc.gov/family-health-history/about/index.html"
@@ -31,5 +31,6 @@
       "alt": "Illustration of a family photo album beside a health notes notebook"
     }
   ],
-  "checks": "116-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 81 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. Live verification pending."
+  "checks": "116-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 81 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. All three articles, images, journal and sitemap verified live.",
+  "publication_commit": "9c105fb"
 }
