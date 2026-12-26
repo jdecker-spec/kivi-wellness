@@ -1,0 +1,35 @@
+{
+  "run_date": "2026-12-26",
+  "status": "prepared",
+  "topic_basis": "December 21 weekly review and coverage gaps, without inferred query volumes.",
+  "sources": [
+    "https://www.cdc.gov/family-health-history/about/index.html"
+  ],
+  "posts": [
+    {
+      "url": "https://kiviwellness.com/blog/nutrition-coaching-client-understanding-check/",
+      "title": "How to check understanding in a nutrition coaching conversation",
+      "audience": "Nutrition professionals",
+      "intent": "Use a short explanation and a practical client example to check whether a nutrition coaching resource makes sense in daily life.",
+      "image": "assets/nutrition-coaching-client-understanding-check.webp",
+      "alt": "Illustration of lesson cards and a recipe worksheet beside a grocery bag"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/wellness-practice-referral-inquiry-workflow/",
+      "title": "A referral inquiry workflow for wellness practices",
+      "audience": "Health professionals and practice leaders",
+      "intent": "Give referring professionals a clear inquiry route and confirm what happens before someone is offered a wellness service.",
+      "image": "assets/wellness-practice-referral-inquiry-workflow.webp",
+      "alt": "Illustration of referral cards and a desk phone at a wellness reception"
+    },
+    {
+      "url": "https://kiviwellness.com/blog/family-health-history-notes-for-clinician/",
+      "title": "How to start family health history notes for your clinician",
+      "audience": "Preventive care",
+      "intent": "Record what you know about conditions in your family, note the gaps and bring your questions to a healthcare appointment.",
+      "image": "assets/family-health-history-notes-for-clinician.webp",
+      "alt": "Illustration of a family photo album beside a health notes notebook"
+    }
+  ],
+  "checks": "116-page structural audit passed; metadata/schema/dates/anchors/sitemap verified; 81 journal cards; all three articles and index checked at 390px, images loaded, no horizontal overflow; viewport reset. Live verification pending."
+}

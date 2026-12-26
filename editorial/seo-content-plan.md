@@ -288,3 +288,6 @@ Use settled date ranges and distinguish consent-limited GA4 traffic from GSC cli
 
 ## December 22 daily publication
 - HR registration accessibility, trainer package-change conversations, and preventive screening result follow-up. The first and third address editorial gaps identified December 21. The third cites MedlinePlus.
+
+## December 26 daily publication
+- Nutrition resource understanding checks, practice referral inquiries and CDC-sourced family health history notes. Audience intent hypotheses, not measured query volumes.
